@@ -1,0 +1,6 @@
+{
+  "name": "Muñeca Pizzería",
+  "description": "Pizzería artesanal gourmet de lujo con horno a la leña, menú interactivo, reserva de mesas y pedidos por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
